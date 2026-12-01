@@ -1,0 +1,8 @@
+<ul class="research-records">
+  {% for entry in include.entries %}
+    <li>
+      <span class="research-date">{{ entry.date }}</span>
+      <div>{{ entry.text | markdownify }}</div>
+    </li>
+  {% endfor %}
+</ul>

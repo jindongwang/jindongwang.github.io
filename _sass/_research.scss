@@ -1,0 +1,106 @@
+.research-content {
+  margin: 2rem 0;
+  line-height: 1.5;
+
+  h2 {
+    margin: 0 0 .5rem;
+    font: 500 1.5rem/1.2 Georgia, serif;
+  }
+
+  summary {
+    position: relative;
+    cursor: pointer;
+    list-style: none;
+    color: var(--global-text-color);
+  }
+
+  summary::-webkit-details-marker { display: none; }
+  summary:focus-visible { outline: 2px solid var(--global-theme-color); outline-offset: 3px; }
+  summary:hover { color: var(--global-theme-color); }
+}
+
+.research-columns {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(1.5rem, 5vw, 3.5rem);
+}
+
+.research-theme {
+  display: grid;
+  grid-row: span 2;
+  grid-template-rows: subgrid;
+
+  header p { margin: 0 0 1rem; }
+}
+
+.research-topic, .research-earlier {
+  border-top: 1px solid var(--global-divider-color);
+  padding: .8rem 0;
+
+  summary {
+    padding-right: 1.6rem;
+    font-weight: 500;
+  }
+
+  summary::after {
+    content: "+";
+    position: absolute;
+    right: .1rem;
+    font-weight: 400;
+  }
+}
+
+.research-topic details[open] > summary::after,
+.research-earlier[open] > summary::after { content: "−"; }
+
+.research-featured {
+  font-size: .92rem;
+  p { margin: .25rem 0 0; }
+}
+
+.research-topic-body {
+  font-size: .94rem;
+  p { margin: .65rem 0; }
+  ul { padding-left: 1.15rem; margin: 0 0 .7rem; }
+}
+
+.research-earlier {
+  margin-top: .6rem;
+  border-bottom: 1px solid var(--global-divider-color);
+  summary span { margin-left: .6rem; font-size: .9rem; font-weight: 400; }
+  p { margin: .65rem 0 0; }
+}
+
+.research-archives { margin-top: 2.25rem; align-items: start; }
+
+.research-records {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+
+  li {
+    display: grid;
+    grid-template-columns: 5.75rem minmax(0, 1fr);
+    gap: .65rem;
+    margin-top: .65rem;
+    font-size: .94rem;
+  }
+  p { margin: 0; }
+}
+
+.research-date { font-variant-numeric: tabular-nums; color: var(--global-text-color-light); }
+
+.research-more {
+  margin-top: .85rem;
+  summary { width: fit-content; color: var(--global-theme-color); }
+  img { margin-top: .9rem; width: 100%; height: auto; }
+  .research-when-open { display: none; }
+  &[open] > summary .research-when-open { display: inline; }
+  &[open] > summary .research-when-closed { display: none; }
+}
+
+@media (max-width: 767px) {
+  .research-columns { grid-template-columns: minmax(0, 1fr); gap: 1.6rem; }
+  .research-theme { display: block; grid-row: auto; }
+  .research-earlier summary span { display: block; margin-left: 0; }
+}
