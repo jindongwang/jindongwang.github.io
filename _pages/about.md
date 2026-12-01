@@ -10,6 +10,9 @@ profile:
   image_circular: true
   address: 
 
+recruitment: >-
+  **PhD and interns:** [PhD recruitment](/phd/), [Internship or collaboration](https://forms.gle/zRcWP49qF9aR1VXW8). [[Chinese version](/phd/#chinese-version)]
+
 news: true  # includes a list of news items
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false  # includes social icons at the bottom of the page
@@ -25,5 +28,3 @@ His research received the ICDM 10-Year Highest Impact Paper Award and best paper
 His research is supported by William & Mary Faculty Research Award, CCI grants, and industrial awards from Amazon, Google, NVIDIA, AMD, and Microsoft.
 His work was applied into Microsoft health and finance products for accurate and efficient prediction, and also reported by [CNN](https://www.cnn.com/2026/11/01/business/anthropic-dont-be-mean-claude-ban), [Forbes](https://www.forbes.com/sites/lanceeliot/2023/11/11/the-answer-to-why-emotionally-worded-prompts-can-goose-generative-ai-into-better-answers-and-how-to-spur-a-decidedly-positive-rise-out-of-ai/?sh=38038fb137e5), [MIT Technology Review](https://www.mittrchina.com/news/detail/13596), and other international media.
 He published a book [Introduction to Transfer Learning](http://jd92.wang/tlbook) and gave tutorials at top conferences including KDD, CVPR, and IJCAI.
-
-**PhD and interns:** [PhD recruitment](/phd/), [Internship or collaboration](https://forms.gle/zRcWP49qF9aR1VXW8). [[Chinese version](/phd/#chinese-version)]
