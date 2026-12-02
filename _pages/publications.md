@@ -13,19 +13,19 @@ nav: true
 
 #### Selected Publications
 
-- **[ICDM'17]** Balanced Distribution Adaptation for Transfer Learning. **(10-Year Most Influential Paper Award, IEEE ICDM 2026; 700+ citations; most cited paper in ICDM'17)**
-- **[Nature'26]** General scales unlock ai evaluation with explanatory and predictive power. 
-- **[Nature AI'26]** Classroom AI: large language models as grade-specific teachers.
+- **[ICDM'17]** Balanced Distribution Adaptation for Transfer Learning. **([10-Year Highest-Impact Paper Award](https://www.linkedin.com/posts/wm-data-science_williamandmary-datascience-icdm2026-activity-7533191706322616320-BCVL) at IEEE ICDM 2026 for this ICDM 2017 paper. 700+ citations; most cited paper in ICDM’17)**
+- **[Nature'26]** General scales unlock ai evaluation with explanatory and predictive power. **(Featured in [Inc.](https://www.inc.com/moses-jeanfrancois/ai-testing-overhaul-study/91327859))**
+- **[Nature AI'26]** Classroom AI: large language models as grade-specific teachers. **(Grade-level alignment evaluated in [human studies with 208 participants](https://www.nature.com/articles/s44387-026-00081-7))**
 - **[NeurIPS'21]** Flexmatch: Boosting semi-supervised learning with curriculum pseudo labeling. **(1400+ Citations; Top 17 most cited NeurIPS papers in the past 5 years)**
-- **[ICML'24 Oral (Top 3%)]** CompeteAI: Understanding Competition Dynamics of LLM-based Agents.
-- **[NeurIPS'24 Spotlight (Top 5%)]** Slight Corruption in Pre-training Data Makes Better Diffusion Models.
-- **[IEEE TPAMI'25]** Impact of Noisy Supervision in Foundation Model Learning.
-- **[ICLR'24 Spotlight (Top 5%)]** DyVal: Dynamic Evaluation of Large Language Models for Reasoning Tasks. 
-- **[ICLR'24 Spotlight (Top 5%)]** Understanding and Mitigating the Label Noise in Pre-training on Downstream Tasks.
-- **[ICML'24]** The good, the bad, and why: Unveiling emotions in generative ai. **(Reported by Forbes and many international media)**
-- **[IEEE TPAMI'24]** DIVERSIFY: A General Framework for Time Series Out-of-distribution Detection and Generalization.
-- **[CIKM'21]** Adarnn: Adaptive learning and forecasting of time series. **(Paperdigest most influencial paper)**
-- **[ACM MM'18 Oral]** Visual domain adaptation with manifold embedded distribution alignment. **(800 Citations; 2nd most cited paper in MM'18)**
+- **[ICML'24 Oral (Top 3%)]** CompeteAI: Understanding Competition Dynamics of LLM-based Agents. **(Featured in [MarkTechPost](https://www.marktechpost.com/2024/07/27/competeai-an-artificial-intelligence-ai-framework-that-understands-the-competition-dynamics-of-large-language-model-based-agents/))**
+- **[NeurIPS'24 Spotlight (Top 5%)]** Slight Corruption in Pre-training Data Makes Better Diffusion Models. **(Perturbing conditioning embeddings [improved image generation](https://arxiv.org/html/2405.20494v2) in both class- and text-conditioned diffusion models)**
+- **[IEEE TPAMI'25]** Impact of Noisy Supervision in Foundation Model Learning. **(Evaluated noisy supervision in both [vision and language models](https://arxiv.org/abs/2403.06869))**
+- **[ICLR'24 Spotlight (Top 5%)]** DyVal: Dynamic Evaluation of Large Language Models for Reasoning Tasks. **(Integrated into [Microsoft PromptBench](https://github.com/microsoftarchive/promptbench) for on-demand generation of reasoning tests)**
+- **[ICLR'24 Spotlight (Top 5%)]** Understanding and Mitigating the Label Noise in Pre-training on Downstream Tasks. **(Extended in [IEEE TPAMI 2025](https://arxiv.org/html/2403.06869v2) to larger models and additional downstream tasks)**
+- **[ICML'24]** The good, the bad, and why: Unveiling emotions in generative ai. **(Earlier work on EmotionPrompt was covered by [Forbes](https://www.forbes.com/sites/lanceeliot/2023/11/11/the-answer-to-why-emotionally-worded-prompts-can-goose-generative-ai-into-better-answers-and-how-to-spur-a-decidedly-positive-rise-out-of-ai/) and [Tech Xplore](https://techxplore.com/news/2023-08-exploring-effects-emotional-stimuli-large.html))**
+- **[IEEE TPAMI'24]** DIVERSIFY: A General Framework for Time Series Out-of-distribution Detection and Generalization. **(Adapted for [VR stroke gesture generation at IEEE VR 2024](https://jd92.wang/assets/files/vr24.pdf))**
+- **[CIKM'21]** Adarnn: Adaptive learning and forecasting of time series. **(400+ citations. Ranked 3rd among CIKM 2021 papers by [Paper Digest in March 2026](https://www.paperdigest.org/2026/03/most-influential-cikm-papers-2026-03-version/))**
+- **[ACM MM'18 Oral]** Visual domain adaptation with manifold embedded distribution alignment. **(900+ citations; 2nd most cited paper in MM’18)**
 
 
 #### Recent Preprints
