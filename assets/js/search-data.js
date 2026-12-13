@@ -749,4 +749,9 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/most-influential-paper-award-2026/";
+            },},{id: "news-kdd-2027-area-chair",
+          title: 'KDD 2027 Area Chair',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/kdd27-ac/";
             },},];
