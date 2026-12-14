@@ -70,7 +70,7 @@ We also work closely with leading companies such as Microsoft, Google, Amazon, a
   - Fill out the online form: [forms.gle/uKTAz3n9ySPeemMBA](https://forms.gle/uKTAz3n9ySPeemMBA)
   - I don't accept email applications now due to high volumes of emails. I only accept the Google Form. Don't send me emails.
 - **Apply through the university website:**
-  - Visit the [William & Mary Ph.D. in Data Science page](https://www.wm.edu/as/data-science/academics/ph-d-data-science/) and submit your application.
+  - Visit William & Mary’s [Ph.D. in Applied Science with a concentration in Data Science](https://cdsp.wm.edu/data-science/degrees/phd-dsci/) page and select **Apply Now** to submit your application.
 
 ### FAQ
 
@@ -171,7 +171,7 @@ A: Anyone who meets any of the following: (1) Places excessive emphasis on exter
   - 在线填写表格：[forms.gle/uKTAz3n9ySPeemMBA](https://forms.gle/uKTAz3n9ySPeemMBA)
   - 请不要直接给我发邮件或试图通过其他社交媒体联系，没时间回复。仅接受 Google Form 套磁。
 - **在大学官方网站申请：**
-  - 访问 [William & Mary 数据科学博士项目页面](https://www.wm.edu/as/data-science/academics/ph-d-data-science/) 并提交申请。
+  - 访问威廉玛丽学院的[应用科学博士项目（数据科学方向）](https://cdsp.wm.edu/data-science/degrees/phd-dsci/)页面，点击 **Apply Now** 提交申请。
 
 ### 常见问题
 
