@@ -3,13 +3,13 @@ layout: page
 permalink: /publications/
 title: Publications
 description: 
-years: [2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017]
+years: [2027, 2026, 2025, 2024, 2023, 2022, 2021, 2020, 2019, 2018, 2017]
 nav: true
 ---
 
 [[Google scholar](https://scholar.google.com/citations?user=hBZ_tKsAAAAJ)]  [[DBLP](https://dblp.org/pid/19/2969-1.html)]  [[View by topic](https://jd92.wang/research/)]
 
-**Selected venues:** Nature (1), Nature portfolio journal (1), ICLR (14), NeurIPS (18), ICML (13), ACL (9), KDD (3), IEEE TPAMI (2), CVPR (4), IEEE TKDE (4), AAAI (1), ICCV (1), ECCV (1), IJCAI (3), UbiComp (3), MM (1).
+**Selected venues:** Nature (1), Nature portfolio journal (1), ICLR (15), NeurIPS (18), ICML (13), ACL (9), KDD (3), IEEE TPAMI (2), CVPR (4), IEEE TKDE (4), AAAI (1), ICCV (1), ECCV (1), IJCAI (3), UbiComp (3), MM (1).
 
 #### Selected Publications
 
@@ -33,7 +33,6 @@ nav: true
 - Streaming Tax: Can Streaming VLMs Replace Their Offline Parents? Zhi Yang, Junzhou Chen, Jindong Wang. [[arxiv](https://arxiv.org/abs/2611.33474)]
 - UniMore: Fine-Grained Supervision for Unified Understanding and Generation. Haoyue Bai, Yinyi Luo, Yicheng He, Qingsong Wen, Sharon Li, Jindong Wang. [[arxiv](https://arxiv.org/abs/2611.08996)]
 - FlexUMM: Flexible Representation Learning for Unified Multimodal Models. Yinyi Luo, Haoyue Bai, Yi Ge, Nilton Cesar Rojas Vales, Marios Savvides, Jindong Wang. [[arxiv](https://arxiv.org/abs/2610.22682)]
-- Lluna: Collaborative Unimodal Models for Missing-Modality Inference. Haoyue Bai, Yinyi Luo, Heqing Huang, Xiaoyuan Yi, James Evans, Jindong Wang. [[arxiv](https://arxiv.org/abs/2610.20526)]
 - Science Utopia? Closed-Loop LLM Simulation of Academic Research Ecosystems. Yiqiao Jin, Yiyang Wang, Lucheng Fu, Bing He, Siheng Xiong, Yijia Xiao, B. Aditya Prakash, Josiah Hester, Srijan Kumar, James Evans, Jindong Wang. [[arxiv](https://arxiv.org/abs/2610.01257)]
 - LatentUMM: Dual Latent Alignment for Unified Multimodal Models. Yinyi Luo, Wenwen Wang, Hayes Bai, Marios Savvides, Jindong Wang. [[arxiv](https://arxiv.org/abs/2605.17766)]
 - UniSD: Towards a Unified Self-Distillation Framework for Large Language Models. Yiqiao Jin, Yiyang Wang, Lucheng Fu, Yijia Xiao, Yinyi Luo, Haoxin Liu, B. Aditya Prakash, Josiah Hester, Jindong Wang, Srijan Kumar. [[arxiv](https://arxiv.org/abs/2605.06597)] [[code](https://github.com/Ahren09/UniSD)]
