@@ -4,25 +4,21 @@
 
 // Typography
 
-// Map the theme's light body text to Segoe UI Regular without changing
-// the weight or style inherited by headings, links and emphasized text.
-@each $weights, $face in (100 400, "Segoe UI"), (500 600, "Segoe UI Semibold"), (700 900, "Segoe UI Bold") {
-  @font-face {
-    font-family: "Segoe UI";
-    src: local($face);
-    font-weight: $weights;
-  }
-
-  @font-face {
-    font-family: "Segoe UI";
-    src: local("#{$face} Italic");
-    font-weight: $weights;
-    font-style: italic;
-  }
+body {
+  font-family: "Segoe UI", Roboto, system-ui, sans-serif;
 }
 
-body {
-  font-family: $site-font-family;
+// Start at Regular instead of MDB's Light so relative bold stays distinct.
+body,
+.navbar,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+table td {
+  font-weight: normal;
 }
 
 p,
