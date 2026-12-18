@@ -754,4 +754,9 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/kdd27-ac/";
+            },},{id: "news-lluna-accepted-at-iclr-2027",
+          title: 'Lluna accepted at ICLR 2027',
+          description: "",
+          section: "News",handler: () => {
+              window.location.href = "/news/lluna-iclr27/";
             },},];
