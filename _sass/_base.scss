@@ -4,6 +4,27 @@
 
 // Typography
 
+// Map the theme's light body text to Segoe UI Regular without changing
+// the weight or style inherited by headings, links and emphasized text.
+@each $weights, $face in (100 400, "Segoe UI"), (500 600, "Segoe UI Semibold"), (700 900, "Segoe UI Bold") {
+  @font-face {
+    font-family: "Segoe UI";
+    src: local($face);
+    font-weight: $weights;
+  }
+
+  @font-face {
+    font-family: "Segoe UI";
+    src: local("#{$face} Italic");
+    font-weight: $weights;
+    font-style: italic;
+  }
+}
+
+body {
+  font-family: $site-font-family;
+}
+
 p,
 h1,
 h2,
@@ -216,7 +237,6 @@ ul.task-list input[type="checkbox"] {
   .more-info {
     margin-bottom: 5px;
     margin-top: 5px;
-    font-family: monospace;
 
     p {
       display: inline-block;
